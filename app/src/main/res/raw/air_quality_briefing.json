@@ -1,0 +1,38 @@
+{
+  "airQualityBriefing": {
+    "source": "한국환경공단 에어코리아 대기오염정보",
+    "note": "미세먼지(PM10), 초미세먼지(PM2.5) 통합 등급 기준. 값은 API에서 실시간으로 받아와 아래 4단계 중 하나에 매칭",
+    "levels": [
+      {
+        "level": "good",
+        "label": "좋음",
+        "briefingText": "오늘 {지역명} 미세먼지는 '좋음'이에요. 산책하기 딱 좋은 날씨네요",
+        "activityGuide": "야외 활동 적극 추천",
+        "iconTint": "green"
+      },
+      {
+        "level": "moderate",
+        "label": "보통",
+        "briefingText": "오늘 {지역명} 미세먼지는 '보통'이에요. 평소처럼 산책이나 외출 다녀와도 괜찮아요",
+        "activityGuide": "야외 활동 무리 없음",
+        "iconTint": "blue"
+      },
+      {
+        "level": "bad",
+        "label": "나쁨",
+        "briefingText": "오늘 {지역명} 미세먼지는 '나쁨'이에요. 오래 걷는 야외 활동보다는 실내 위주로 계획해보세요. 나가신다면 마스크를 챙기세요",
+        "activityGuide": "실내 활동 대체 카드 노출, 마스크 안내",
+        "iconTint": "orange"
+      },
+      {
+        "level": "veryBad",
+        "label": "매우나쁨",
+        "briefingText": "오늘 {지역명} 미세먼지가 '매우나쁨'이에요. 오늘은 산책보다 실내에서 쉬는 게 어때요? 외출이 꼭 필요하면 마스크를 꼭 챙기고, 장시간 야외 활동은 피해주세요",
+        "activityGuide": "야외 활동 카드 숨김 또는 경고 태그, 실내 활동만 노출",
+        "iconTint": "red"
+      }
+    ],
+    "uiPlacement": "히어로 이미지와 상단 요약(stageSummary) 사이에 별도 '오늘의 브리핑' 카드로 배치. 임신 주차 콘텐츠(정적)와 분리해서 매일 갱신",
+    "activityCardIntegration": "activityCards 중 야외 활동(버튼에 search_place 포함)은 level이 bad/veryBad일 때 카드 상단에 '미세먼지 나쁨' 경고 태그를 붙이거나, 실내 대체 카드로 자동 치환하는 로직을 앱단에서 구현 필요"
+  }
+}
