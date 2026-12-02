@@ -2,6 +2,8 @@
 
 엄마가 편해야 태교도 편하다. 임신 주수와 그날의 컨디션에 맞춰 갈 만한 곳과 필요한 정보를 찾아주는 임산부 여행 앱입니다.
 
+**[APK 다운로드 (Releases)](https://github.com/Sumiran-lee/taegyo-trip/releases/latest)** · Android 7.0 이상
+
 <p align="center">
   <img src="screenshots/01.png" width="100%">
   <img src="screenshots/02.png" width="100%">
